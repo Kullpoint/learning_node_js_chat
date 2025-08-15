@@ -1,0 +1,22 @@
+{
+  "name": "node_js_chat",
+  "version": "1.0.0",
+  "description": "Node JS Chat ",
+  "license": "ISC",
+  "author": "Kullpoint",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server",
+    "dev": "nodemon server"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "express": "^5.1.0",
+    "qs": "^6.14.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
